@@ -1,0 +1,13 @@
+.custom-table
+{
+  border-collapse: collapse; /* Keeps borders neat */
+  width: 100%; /* Adjust to desired width */
+}
+
+.custom-table td
+{
+  border: 2px solid black; /* Border thickness and color */
+  padding: 15px; /* Space between text and border */
+  text-align: left; /* or center/right */
+  font-size: 1.1rem; /* Adjust text size */
+}

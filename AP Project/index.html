@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySync</title>
+    <link rel="stylesheet" href="customization-files/style.css">
+    <link rel="stylesheet" href="customization-files/stylesdiv.css">
+    <link rel="stylesheet" href="customization-files/stylesdiv2.css">
+    <link rel="stylesheet" href="customization-files/custom-table.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+
+            <li>
+              <a href="#">History</a>
+              <ul>
+                    <li><a href="apush.html">AP U.S. </a></li>
+                    <li><a href="apwh.html">AP World History</a></li> 
+		    <li><a href="apeuro.html">AP European History</a></li>
+                </ul>
+            </li>
+
+            <li>
+              <a href="#">Social Sciences</a>
+              <ul>
+                    <li><a href="appsych.html">AP Psychology</a></li>
+                    <li><a href="apmicro.html">AP Microeconomics</a></li> 
+		    <li><a href="apmacro.html">AP Macroeconomics</a></li>
+                    <li><a href="apafro.html">AP African American Studies</a></li>
+                    <li><a href="apgov.html">AP Comparative Government & Politics</a></li> 
+		    <li><a href="aphg.html">AP Human Geography</a></li>
+                    <li><a href="apusgov.html">AP U.S. Government & Politics</a></li>
+                </ul>
+            </li>
+
+            <li>
+              <a href="#">English</a>
+              <ul>
+                    <li><a href="aplang.html">AP Englih Language & Composition</a></li>
+                    <li><a href="aplit.html">AP English Literature & Culture</a></li> 
+                </ul>
+            </li>
+
+            <li>
+              <a href="#">Arts</a>
+              <ul>
+                    <li><a href="ap2d.html">AP 2-D Art & Design</a></li>
+                    <li><a href="ap3d.html">AP 3-D Art & Design</a></li> 
+                    <li><a href="apdraw.html">AP Drawing</a></li>
+                    <li><a href="aparthistory.html">AP Art History</a></li> 
+                    <li><a href="apmusictheory.html">AP Music Theory</a></li>
+                </ul>
+            </li>
+
+            <li>
+              <a href="#">Sciences</a>
+              <ul>
+                    <li><a href="apbio.html">AP Biology</a></li>
+                    <li><a href="apchem.html">AP Chemistry</a></li> 
+		    <li><a href="apes.html">AP Environmental Science</a></li>
+		    <li><a href="apphysics1.html">AP Physics 1</a></li>
+		    <li><a href="apphysics2.html">AP Physics 2</a></li>
+		    <li><a href="apphysicsc-m.html">AP Physics C: Mechanics</a></li>
+		    <li><a href="apphysicsc-e&m.html">AP Physics C: Electricity & Magnetism</a></li>
+                </ul>
+            </li>
+
+            <li>
+              <a href="#">Mathematics</a>
+              <ul>
+                    <li><a href="apcalcab.html">AP Calculus AB</a></li>
+                    <li><a href="apcalcbc.html">AP Calculus BC</a></li> 
+		    <li><a href="apstats.html">AP Statistics</a></li>
+		    <li><a href="apprecalc.html">AP Precalculus</a></li>
+		    <li><a href="apcsa.html">AP Computer Science A</a></li>
+		    <li><a href="apcsp.html">AP Computer Science Principles</a></li>
+                </ul>
+            </li>
+
+            <li>
+              <a href="#">World Langauges</a>
+              <ul>
+                    <li><a href="apspanishlang.html">AP Spanish Language & Culture</a></li>
+                    <li><a href="apspanishlit.html">AP Spanish Literature & Culture</a></li>
+                    <li><a href="apfrenchlang.html">AP French Language & Culture</a></li>
+                    <li><a href="apitalianlang.html">AP Italian Language & Culture</a></li>
+                    <li><a href="apgermanlang.html">AP German Language & Culture</a></li>
+                    <li><a href="apjapaneselang.html">AP Japanese Language & Culture</a></li>
+                    <li><a href="apchineselang.html">AP Chinese Language & Culture</a></li>
+                    <li><a href="aplatin.html">AP Latin</a></li>
+                </ul>
+            </li>
+
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h1>Welcome to the StudySync</h1>
+        <p>This website contains study resources for various AP classes. Click on a subject in the navigation bar to view its units and resources.</p> <br>
+        
+        <h2>Currently Available</h2>
+	<ul>
+	    <li> <strong> Currently Under Development</strong></li>
+	</ul><br>
+
+	<h2> Curently Under Progress</h2>
+        <ul>
+            <li><strong>AP U.S. History</strong>: Units 1–9</li>
+        </ul><br>
+
+	<h2>Future Plans</h2>
+	<ul>
+       	    <li><strong>AP World History</strong>: Units 1–9</li>
+	    <li><strong>AP Computer Science A</strong>: Units 1–10</li>
+	    <li><strong>AP Calculus AB</strong>: Units 1–8</li>
+	    <li><strong>AP Calculus BC</strong>: Units 1–10</li>
+	    <li><strong>AP Spanish Language & Culture</strong>: Units 1–6</li>
+	    <li><strong>AP Human Geography</strong>: Units 1–7</li>
+	    <li><strong>AP Chemistry</strong>: Units 1–9</li>
+        </ul><br>
+    </div>
+
+	<script>
+	function toggleDetails(unitElement)
+	{const details = unitElement.querySelector('.unit-details');
+	details.style.display = (details.style.display === 'block') ?
+	 'none' : 'block';}
+
+	function toggleDetails(element)
+	{ element.classList.toggle("open"); }
+	</script>
+
+    <footer>
+        <p> 2025 StudySync</p>
+    </footer>
+
+</body>
+</html>
